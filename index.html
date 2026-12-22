@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Даниил Алексеев — веб-дизайнер и разработчик</title>
+  <meta name="description" content="Портфолио Даниила Алексеева. 3D-моделирование, складской учёт, Telegram-боты и другие проекты.">
+  <meta property="og:title" content="Даниил Алексеев — портфолио">
+  <meta property="og:description" content="Мои проекты, архив работ и форма связи.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/avatar.webp">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.min.css">
+  <script src="js/script.min.js" defer></script>
+</head>
+<body id="top">
+  <header class="header">
+    <a class="logo" href="#top" aria-label="Даниил Алексеев, в начало">ДА</a>
+    <button class="theme-toggle" type="button" aria-label="Тёмная тема" aria-pressed="false" title="Переключить тему">
+      <span class="theme-icon" aria-hidden="true">☾</span>
+    </button>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Меню"></button>
+    <nav id="nav" class="nav" aria-label="Основное меню">
+      <ul class="links">
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#projects">Проекты</a></li>
+        <li><a href="#archive">Архив</a></li>
+      </ul>
+      <a class="button" href="#contact">Связаться ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="available">Открыт для проектов</p>
+        <h1>Даниил<br>Алексеев</h1>
+        <p class="role">Веб-дизайнер и разработчик</p>
+        <div class="actions">
+          <a class="button accent" href="#projects">Мои проекты ↓</a>
+          <a class="button outline" href="#contact">Написать ↗</a>
+        </div>
+      </div>
+      <img class="avatar" src="assets/images/avatar.webp" width="802" height="802" alt="Даниил Алексеев на фоне фонтанов">
+    </section>
+
+    <section class="about" id="about">
+      <h2>Обо мне</h2>
+      <ul>
+        <li><strong>Алексеев Даниил Денисович</strong></li>
+        <li>Moscow / MISIS / Tech &amp; Science</li>
+        <li>Увлечения — Cycling &amp; Alpine Skiing</li>
+        <li>Любимые предметы — Math &amp; Modeling</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <div class="heading">
+        <h2>Проекты</h2>
+        <button class="button" id="add">+ Добавить<span class="wide"> работу</span></button>
+      </div>
+      <div class="filters" aria-label="Категории проектов" role="group">
+        <button aria-pressed="true">Все</button>
+        <button aria-pressed="false">3D</button>
+        <button aria-pressed="false">Учёт</button>
+        <button aria-pressed="false">Боты</button>
+      </div>
+      <div class="gallery"></div>
+      <p class="message" id="notice" role="status"></p>
+    </section>
+
+    <section class="archive" id="archive">
+      <h2>Архив работ</h2>
+      <table aria-label="Архив работ">
+        <thead>
+          <tr>
+            <th scope="col">Проект</th>
+            <th scope="col">Тип</th>
+            <th scope="col"><span class="wide">Инструмент</span><span class="short">Софт</span></th>
+            <th scope="col" aria-sort="descending"><button id="sort">Год ↓</button></th>
+            <th scope="col">Статус</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+        <tfoot><tr><th colspan="4" scope="row">Всего работ</th><td id="total"></td></tr></tfoot>
+      </table>
+    </section>
+
+    <section class="contact" id="contact">
+      <div>
+        <h2>Связаться</h2>
+        <a href="mailto:hello@example.com">hello@example.com ↗</a>
+      </div>
+      <form id="feedback" novalidate>
+        <div class="fields">
+          <label>Имя
+            <input name="name" type="text" placeholder="Ваше имя" autocomplete="name" required minlength="2" maxlength="70">
+          </label>
+          <label>Почта
+            <input name="email" type="email" placeholder="name@example.com" autocomplete="email" required>
+          </label>
+          <label>Тип проекта
+            <select name="type" required>
+              <option value="">Выберите тип</option>
+              <option>3D-моделирование</option>
+              <option>Система учёта</option>
+              <option>Telegram-бот</option>
+              <option>Сайт</option>
+              <option>Другое</option>
+            </select>
+          </label>
+          <label>Бюджет, ₽
+            <input name="budget" type="number" placeholder="От 1 000 до 5 000 000" min="1000" max="5000000" required>
+          </label>
+        </div>
+        <label>О проекте
+          <textarea name="details" placeholder="Задача, пожелания и сроки" required maxlength="2000"></textarea>
+        </label>
+        <fieldset>
+          <legend>Как удобнее связаться?</legend>
+          <label class="choice"><input type="radio" name="channel" value="email" checked>По почте</label>
+          <label class="choice"><input type="radio" name="channel" value="telegram">В Telegram</label>
+        </fieldset>
+        <label class="choice"><input type="checkbox" name="consent" required>Согласен на обработку данных</label>
+        <button class="button accent" type="submit" disabled>Отправить сообщение ↗</button>
+        <p class="message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© Даниил Алексеев, 2026</span>
+    <a href="#top">Наверх ↑</a>
+  </footer>
+
+  <dialog id="editor" aria-labelledby="editor-title">
+    <div class="heading">
+      <h2 id="editor-title">Добавить работу</h2>
+      <button class="close" aria-label="Закрыть">×</button>
+    </div>
+    <form id="project-form">
+      <label>Название
+        <input name="title" placeholder="Например, Кабинет" required maxlength="50" pattern=".*\S.*">
+      </label>
+      <label>Категория
+        <select name="category"><option>3D</option><option>Учёт</option><option>Боты</option></select>
+      </label>
+      <label>Описание работы
+        <textarea name="description" placeholder="Что вы сделали и как" required maxlength="600"></textarea>
+      </label>
+      <label class="button outline upload">Выбрать обложку
+        <input name="cover" type="file" accept="image/jpeg,image/png,image/webp" required>
+      </label>
+      <p class="message" role="status"></p>
+      <button class="button accent" type="submit">Добавить</button>
+    </form>
+  </dialog>
+
+  <dialog id="viewer" aria-labelledby="project-title">
+    <div class="heading">
+      <h2 id="project-title">Просмотр проекта</h2>
+      <button class="close" aria-label="Закрыть">×</button>
+    </div>
+    <img class="cover" src="assets/images/room.webp" alt="Модель рабочего места" loading="lazy">
+    <h3 id="technology">Технологии</h3>
+    <p id="description"></p>
+    <button class="button accent close-view">Закрыть</button>
+  </dialog>
+
+  <dialog id="confirm" aria-labelledby="question">
+    <h2 id="question">Удалить работу?</h2>
+    <p>Карточка исчезнет из галереи и архива.</p>
+    <div class="actions">
+      <button class="button outline" id="cancel">Отмена</button>
+      <button class="button" id="delete">Удалить</button>
+    </div>
+  </dialog>
+</body>
+</html>

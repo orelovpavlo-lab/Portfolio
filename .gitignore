@@ -1,0 +1,9 @@
+/.vscode/
+/.idea/
+/node_modules/
+/Figma/
+/Практика_12_2026.docx
+/avatar.jpg
+~$*
+Thumbs.db
+.DS_Store

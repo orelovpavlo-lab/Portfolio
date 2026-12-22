@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="1" y="7" width="60" height="50" rx="14" fill="#1b1b19"/>
+  <text x="30" y="41" text-anchor="middle" fill="#f8f7f1" font-family="Arial,sans-serif" font-size="26" font-weight="bold">ДА</text>
+  <circle cx="56" cy="10" r="7" fill="#ff592b"/>
+</svg>

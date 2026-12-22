@@ -25,14 +25,6 @@
 - `assets/images/` — фотография, обложки и favicon.
 - `assets/fonts/` — Inter и лицензия шрифта.
 
-## Проверки для зачёта
-
-1. **W3C — HTML.** Пока сайт в папке, загрузите `index.html` через **File Upload** и нажмите **Check**. После публикации вставьте HTTPS-адрес сайта в поле **Address**. Для отчёта сохраните результат с нулём ошибок. [W3C Nu HTML Checker](https://validator.w3.org/nu/)
-2. **Google Lighthouse — производительность.** Запустите сайт через Live Server и откройте его в Chrome. Нажмите **F12** → **Lighthouse** → **Navigation**, выберите **Mobile** и **Performance**, затем запустите проверку. Повторите с **Desktop**. Нужен **Performance ≥ 80**. [Инструкция Chrome DevTools](https://developer.chrome.com/docs/devtools/lighthouse)
-3. **Google PageSpeed Insights — проверка после публикации.** Вставьте публичную HTTPS-ссылку, нажмите **Analyze** и посмотрите оценки в режиме Mobile и Desktop. [PageSpeed Insights](https://pagespeed.web.dev/)
-4. **Chrome DevTools — консоль и адаптивность.** Во вкладке **Console** проверьте, что при загрузке и работе с сайтом нет ошибок. Включите **Toggle device toolbar** сочетанием **Ctrl+Shift+M** при открытых DevTools и проверьте ширины 390, 768 и 1440 px.
-
-Для редактирования можно подключить исходные файлы в `index.html`. Чтобы обновить минифицированные версии, выполните в папке сайта при установленном Node.js
 
 ```sh
 npx --yes clean-css-cli -o css/style.min.css css/style.css
